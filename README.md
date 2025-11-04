@@ -1,67 +1,96 @@
-#  Hi there, I'm Ismail Lamraoui!
+<img align="left" height="150" src="https://avatars.githubusercontent.com/u/212132588?v=4"  />
 
-Welcome to my GitHub! I'm a passionate and curious engineering student at ENSA Oujda (Morocco), exploring the world of software development, data, and technology-driven impact.  
+###
 
----
+<h1 align="center">Hi there, I'm Ismail Lamraoui!</h1>
 
-## 🧭 What I'm Working On
+###
 
-- 🔬 **Blood Donation Awareness Website**  
-  A dynamic, educational platform to raise awareness and provide resources about blood donation in Morocco. Currently built with HTML & CSS — working on adding responsiveness, JavaScript interactions, and possibly user forms.
+<h4 align="left">Welcome to my GitHub! I'm a passionate and curious engineering student at ENSA Oujda (Morocco), exploring the world of software development, data, and technology-driven impact.</h4>
 
-- 🏫 **JavaFX Projects**  
-  - A **School Management System** and a **Medical App** using JavaFX, MVC architecture, and MySQL.
-  - Practicing clean architecture, UML modeling, and gradual project improvements.
+###
 
-- 🧠 **Python for Data**  
-  Focused on object-oriented design, `NumPy`, `pandas`, and `matplotlib`. Learning by building, not just watching tutorials.
+<br clear="both">
 
----
+<div align="right">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <a href="ismail.lamraoui.23@ump.ac.ma" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=black&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+  </a>
+</div>
 
-##  My Tech Stack
+###
 
-**Languages & Tools:**
-- Java • Python • C++ • JavaScript (learning) • SQL  
-- HTML • CSS • JavaFX • MySQL  
-- Git & GitHub • VS Code • NetBeans • UML  
+<h2 align="center">🛠 Language and tools</h2>
 
----
+###
 
-## 🧭 Currently Learning
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg" height="40" alt="symfony logo"  />
+</div>
 
-- 🕸️ Frontend Web Development (JavaScript, Bootstrap, responsiveness)
--  Data Analysis with Python libraries
--  MVC design pattern in desktop applications
-- 🌐 Network routing, OS fundamentals, compilation (for my coursework)
+###
 
----
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=43&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+</div>
 
-## 🧭 Academic & Club Life
+###
 
-- 🧮 Mentored first-year students in **computer architecture** through a club event *"فاتحة نور"*
-- 🎤 Participated in a public speaking competitions
-- 💼 President of my cultural and educational club 
+<h3 align="left">🧭 What I'm Working On</h3>
 
----
+###
 
-##  Fun Facts
+<p align="left">🔬 Blood Donation Awareness Website<br>     A dynamic, educational platform to raise awareness and provide resources about blood donation in Morocco. Currently built with HTML & CSS — working on adding responsiveness, JavaScript interactions, and possibly user forms.<br><br>   🏫    JavaFX Projects<br>    A School Management System and a Medical App using JavaFX, MVC architecture, and MySQL.<br>Practicing clean architecture, UML modeling, and gradual project improvements.<br><br>  🧠 Python for Data<br>Focused on object-oriented design, NumPy, pandas, and matplotlib. Learning by building, not just watching tutorials</p>
 
-- I love learning through **hands-on building**, **competitions**, and helping others grasp tough concepts.
-- Big fan of mixing **tech** with **real-world impact** — like awareness platforms and educational games.
-- I also design quiz games (like image-based guessing about historical/political figures).
+###
 
----
+<h3 align="left">🧭 Currently Learning</h3>
 
-## 📨 Let's Connect
+###
 
-I'm always open to collaborations, **feedback**, or just a good conversation about tech, education, or meaningful ideas.
+<p align="left">🕸️ Frontend Web Development (JavaScript, Bootstrap, responsiveness)<br><br>Data Analysis with Python libraries<br>MVC design pattern in desktop applications<br><br>🌐 Network routing, OS fundamentals, compilation (for my coursework)</p>
 
-- 📧 Email: ismail.lamraoui.23@ump.ac.ma
-- 💼 LinkedIn: www.linkedin.com/in/ismail-lamraoui-708134297
-- 🌐 Portfolio (coming soooon...)
+###
 
----
+<h3 align="left">🧭 Academic & Club Life</h3>
 
-> "A wise man once said: SaaatMmmaaat"
+###
 
-Thanks for visiting my GitHub! 🌟
+<p align="left">🧮 Mentored first-year students in computer architecture through a club event "فاتحة نور"<br><br>🎤 Participated in a public speaking competitions<br><br>💼 President of my cultural and educational club</p>
+
+###
+
+<h3 align="center">🔥   My Stats :</h3>
+
+###
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lamraouii&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="250" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lamraouii&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img src="https://streak-stats.demolab.com?user=lamraouii&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
+
+###
+
+<img src="https://raw.githubusercontent.com/lamraouii/lamraouii/output/snake.svg" alt="Snake animation" />
+
+###
