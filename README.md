@@ -45,8 +45,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg" height="40" alt="symfony logo"  />
-  <img width="12"/>
-  <img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg](https://github.com/devicons/devicon/blob/v2.18.0/icons/docker/docker-original.svg)" height="40" alt="docker logo"  />
+ <img width=\"12\" />\n <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg\" height=\"40\" alt=\"docker logo\" />\n <img width=\"12\" />\n <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg\" height=\"40\" alt=\"jenkins logo\" />\n <img width=\"12\" />\n <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg\" height=\"40\" alt=\"sonarqube logo\" />\n <img width=\"12\" />\n <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg\" height=\"40\" alt=\"spring logo\" />
   
 </div>
 
